@@ -1,5 +1,5 @@
 {% set name = "hapiclient" %}
-{% set version = "0.2.9" %}
+{% set version = "0.3.4" %}
 {% set python_min = "3.8" %}
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/hapiclient-{{ version }}.tar.gz
-  sha256: 2707b11b0833b6efc0b66de6d4a27e1528091fa51d8190c69c362f50ba6199be
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/hapiclient-{{ version }}.tar.gz
+  sha256: de6e5c635f773e7b5602622c3fc872a627319432c1ae5317bca0a1f5b9871fa8
 
 build:
   noarch: python
